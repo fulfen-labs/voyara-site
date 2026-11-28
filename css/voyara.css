@@ -1,4 +1,4 @@
-/* Voyara design system: components, version 1.1.0. Voyara is fictional (Fulfen Labs).
+/* Voyara design system: components, version 1.2.0. Voyara is fictional (Fulfen Labs).
    Load voyara-tokens.css first. Every colour, size and space comes from a --vy- token: no raw values for those here.
    Class names: vy-<component>, vy-<component>__<part>, vy-<component>--<variant>. Plain CSS, no scripts. */
 
@@ -158,6 +158,12 @@ code, kbd { font-family: var(--vy-font-family-mono); font-size: 0.92em; }
 .vy-tag--success { background: var(--vy-success-bg); color: var(--vy-success-text); }
 .vy-tag--warning { background: var(--vy-warning-bg); color: var(--vy-warning-text); }
 .vy-tag--danger { background: var(--vy-danger-bg); color: var(--vy-danger-text); }
+/* Figures: a label above a big number, for dashboards and reports. <dl class="vy-figures"><div class="vy-figure"><dt>…</dt><dd>…</dd></div></dl> */
+.vy-figures { display: grid; gap: var(--vy-space-4); grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); margin: var(--vy-space-5) 0; }
+.vy-figure { background: var(--vy-surface); border: 1px solid var(--vy-border); border-radius: var(--vy-radius-md); padding: var(--vy-space-4); box-shadow: var(--vy-shadow-sm); }
+.vy-figure dt { color: var(--vy-text-muted); font-size: var(--vy-font-size-sm); }
+.vy-figure dd { margin: 0; color: var(--vy-heading); font-size: var(--vy-font-size-2xl); font-weight: var(--vy-font-weight-bold); line-height: var(--vy-line-height-tight); font-variant-numeric: tabular-nums; }
+.vy-figure__note { display: block; margin-top: var(--vy-space-1); color: var(--vy-text-muted); font-size: var(--vy-font-size-xs); font-weight: var(--vy-font-weight-regular); }
 .vy-disclosure { border: 1px solid var(--vy-border); border-radius: var(--vy-radius-md); padding: 0 var(--vy-space-4); }
 .vy-disclosure summary { cursor: pointer; padding: var(--vy-space-4) 0; font-weight: var(--vy-font-weight-semibold); color: var(--vy-heading); }
 .vy-disclosure[open] summary { border-bottom: 1px solid var(--vy-border); margin-bottom: var(--vy-space-4); }
