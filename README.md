@@ -6,4 +6,4 @@ Voyara Insurance is a fictional travel insurer created by Fulfen Labs (https://f
 insurance is sold here, and nothing on the site collects your details.
 
 This repository holds only the built pages. Don't edit it here: it is replaced from the source on each release
-(source commit 37d1c96).
+(source commit d2a0e2d).

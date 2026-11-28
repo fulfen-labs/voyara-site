@@ -1,4 +1,4 @@
-/* Voyara design system: components, version 1.0.0. Voyara is fictional (Fulfen Labs).
+/* Voyara design system: components, version 1.1.0. Voyara is fictional (Fulfen Labs).
    Load voyara-tokens.css first. Every colour, size and space comes from a --vy- token: no raw values for those here.
    Class names: vy-<component>, vy-<component>__<part>, vy-<component>--<variant>. Plain CSS, no scripts. */
 
@@ -154,6 +154,10 @@ code, kbd { font-family: var(--vy-font-family-mono); font-size: 0.92em; }
 .vy-alert--danger { background: var(--vy-danger-bg); color: var(--vy-danger-text); }
 .vy-alert > :last-child { margin-bottom: 0; }
 .vy-tag { display: inline-block; padding: 0.15em 0.7em; border-radius: var(--vy-radius-pill); background: var(--vy-surface-brand); color: var(--vy-heading); font-size: var(--vy-font-size-xs); font-weight: var(--vy-font-weight-semibold); }
+.vy-tag--info { background: var(--vy-info-bg); color: var(--vy-info-text); }
+.vy-tag--success { background: var(--vy-success-bg); color: var(--vy-success-text); }
+.vy-tag--warning { background: var(--vy-warning-bg); color: var(--vy-warning-text); }
+.vy-tag--danger { background: var(--vy-danger-bg); color: var(--vy-danger-text); }
 .vy-disclosure { border: 1px solid var(--vy-border); border-radius: var(--vy-radius-md); padding: 0 var(--vy-space-4); }
 .vy-disclosure summary { cursor: pointer; padding: var(--vy-space-4) 0; font-weight: var(--vy-font-weight-semibold); color: var(--vy-heading); }
 .vy-disclosure[open] summary { border-bottom: 1px solid var(--vy-border); margin-bottom: var(--vy-space-4); }
