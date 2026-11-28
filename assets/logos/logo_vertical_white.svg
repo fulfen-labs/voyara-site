@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Icon -->
+  <path d="M100 40 L160 150 L100 130 L40 150 Z" fill="#FFFFFF" />
+  
+  <!-- Text -->
+  <text x="100" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">VOYARA</text>
+</svg>

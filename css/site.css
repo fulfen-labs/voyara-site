@@ -1,0 +1,2 @@
+/* voyara.uk only: settings for the design system's components. No colours or sizes here: those are tokens. */
+:root { --vy-hero-image: url('../assets/images/hero-background.png'); }
